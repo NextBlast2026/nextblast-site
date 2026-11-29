@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>NextBlast</title>
+<rect width="512" height="512" rx="116" fill="#0F1B2D"/>
+<polyline points="112,112 184,184 256,256 184,328 112,400" fill="none" stroke="#FF6B1A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328,184 400,256 328,328" fill="none" stroke="#FF6B1A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="112" cy="112" r="21" fill="#FF6B1A"/>
+<circle cx="184" cy="112" r="21" fill="#FFFFFF"/>
+<circle cx="256" cy="112" r="21" fill="#FFFFFF"/>
+<circle cx="328" cy="112" r="21" fill="#FFFFFF"/>
+<circle cx="400" cy="112" r="21" fill="#FFFFFF"/>
+<circle cx="112" cy="184" r="21" fill="#FFFFFF"/>
+<circle cx="184" cy="184" r="21" fill="#FF6B1A"/>
+<circle cx="256" cy="184" r="21" fill="#FFFFFF"/>
+<circle cx="328" cy="184" r="21" fill="#FF6B1A"/>
+<circle cx="400" cy="184" r="21" fill="#FFFFFF"/>
+<circle cx="112" cy="256" r="21" fill="#FFFFFF"/>
+<circle cx="184" cy="256" r="21" fill="#FFFFFF"/>
+<circle cx="256" cy="256" r="21" fill="#FF6B1A"/>
+<circle cx="328" cy="256" r="21" fill="#FFFFFF"/>
+<circle cx="400" cy="256" r="21" fill="#FF6B1A"/>
+<circle cx="112" cy="328" r="21" fill="#FFFFFF"/>
+<circle cx="184" cy="328" r="21" fill="#FF6B1A"/>
+<circle cx="256" cy="328" r="21" fill="#FFFFFF"/>
+<circle cx="328" cy="328" r="21" fill="#FF6B1A"/>
+<circle cx="400" cy="328" r="21" fill="#FFFFFF"/>
+<circle cx="112" cy="400" r="21" fill="#FF6B1A"/>
+<circle cx="184" cy="400" r="21" fill="#FFFFFF"/>
+<circle cx="256" cy="400" r="21" fill="#FFFFFF"/>
+<circle cx="328" cy="400" r="21" fill="#FFFFFF"/>
+<circle cx="400" cy="400" r="21" fill="#FFFFFF"/>
+</svg>
