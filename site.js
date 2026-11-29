@@ -3,8 +3,8 @@
    Para ativar: preencha FORM.acao e os códigos entry.* de cada campo (veja LEIA-ME.md).
    Enquanto FORM.acao estiver vazio, o botão abre o e-mail com os dados preenchidos. */
 const FORM = {
-  acao: "",
-  campos: { nome: "", empresa: "", cargo: "", email: "", whatsapp: "", mensagem: "" }
+  acao: "https:/" + "/docs.google.com/forms/d/e/1FAIpQLSf_y2Q3uZaYNv-8u8tccN92PTpfaoB-9wBAX6DZmUz6EMAzuQ/formResponse",
+  campos: { nome: "entry.1080579344", empresa: "entry.10048672", cargo: "entry.1032928049", email: "entry.1010808816", whatsapp: "entry.1874145714", mensagem: "entry.392907992" }
 };
 
 (function () {
