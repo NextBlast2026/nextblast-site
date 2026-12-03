@@ -20,11 +20,12 @@ const FORM = {
     if (!f.aceite.checked) { diz("Marque a concordância com a Política de Privacidade.", "erro"); return; }
     const btn = f.querySelector("button"); btn.disabled = true;
     if (!FORM.acao) {
-      const corpo = ["Nome: " + d.nome, "Empresa: " + (d.empresa || ""), "Cargo: " + (d.cargo || ""), "E-mail: " + d.email, "WhatsApp: " + (d.whatsapp || ""), "", d.mensagem || ""].join("\n");
-      location.href = "mailto:contato@nextblast.com.br?subject=" + encodeURIComponent("Demonstração NextBlast") + "&body=" + encodeURIComponent(corpo);
+      const corpo = ["Prefere: " + (d.prefere || ""), "Nome: " + d.nome, "Empresa: " + (d.empresa || ""), "Cargo: " + (d.cargo || ""), "E-mail: " + d.email, "WhatsApp: " + (d.whatsapp || ""), "", d.mensagem || ""].join("\n");
+      location.href = "mailto:contato@nextblast.com.br?subject=" + encodeURIComponent("Avaliação NextBlast") + "&body=" + encodeURIComponent(corpo);
       diz("Abrimos o seu e-mail com os dados preenchidos. É só enviar.", "certo"); btn.disabled = false; return;
     }
     const corpo = new URLSearchParams();
+    d.mensagem = "[Prefere: " + (d.prefere || "Link de avaliação") + "] " + (d.mensagem || "");
     for (const [k, id] of Object.entries(FORM.campos)) if (id) corpo.append(id, (d[k] || "").trim());
     diz("Enviando…");
     try {
@@ -35,4 +36,28 @@ const FORM = {
     }
     btn.disabled = false;
   });
+})();
+
+/* Ampliar imagens: clique num recurso (ou na imagem do topo) para ver em tela cheia */
+(function () {
+  const dlg = document.getElementById("zoom"); if (!dlg || !dlg.showModal) return;
+  const zi = document.getElementById("zImg"), zc = document.getElementById("zCap");
+  const itens = [...document.querySelectorAll(".hero-img img, .card img")].map(img => {
+    const card = img.closest(".card"), h = card && card.querySelector("h3");
+    return { el: card || img, img, cap: (h ? h.textContent + ": " : "") + img.alt };
+  });
+  let i = 0;
+  const mostra = k => { i = (k + itens.length) % itens.length; zi.src = itens[i].img.currentSrc || itens[i].img.src; zi.alt = itens[i].img.alt; zc.textContent = itens[i].cap; };
+  itens.forEach((it, k) => {
+    it.el.classList.add("ampliavel"); it.el.tabIndex = 0; it.el.setAttribute("role", "button");
+    it.el.setAttribute("aria-label", "Ampliar imagem: " + it.cap);
+    const abre = () => { mostra(k); dlg.showModal(); };
+    it.el.addEventListener("click", abre);
+    it.el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abre(); } });
+  });
+  dlg.querySelector(".z-fecha").addEventListener("click", () => dlg.close());
+  dlg.querySelector(".z-ant").addEventListener("click", () => mostra(i - 1));
+  dlg.querySelector(".z-prox").addEventListener("click", () => mostra(i + 1));
+  dlg.addEventListener("click", e => { if (e.target === dlg || e.target.tagName === "FIGURE") dlg.close(); });
+  dlg.addEventListener("keydown", e => { if (e.key === "ArrowLeft") mostra(i - 1); if (e.key === "ArrowRight") mostra(i + 1); });
 })();

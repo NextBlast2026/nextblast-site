@@ -33,7 +33,7 @@
       <a href="#recursos">Recursos</a>
       <a href="#para-quem">Para quem</a>
     </nav>
-    <a href="#demonstracao" class="btn btn-p btn-sm">Agendar demonstração</a>
+    <a href="#avaliacao" class="btn btn-p btn-sm">Avaliação gratuita</a>
   </div>
 </header>
 
@@ -46,9 +46,11 @@
         <h1>Plano de fogo completo, <span>no navegador.</span></h1>
         <p class="lead">Do croqui de campo ao relatório em PDF: carregamento, ligação, carga máxima por espera, vibração e fragmentação num só lugar. Nada para instalar.</p>
         <div class="acoes">
-          <a href="#demonstracao" class="btn btn-p">Agende uma demonstração</a>
+          <a href="#avaliacao" class="btn btn-p">Peça seu link de avaliação gratuito</a>
           <a href="#como-funciona" class="btn btn-s">Veja em 1 minuto</a>
         </div>
+        <p class="gratis">Gratuito, sem cartão e sem instalar nada.</p>
+        <a href="#vibracao" class="hero-vib"><span aria-hidden="true">▶</span> Limite de vibração na licença? Veja em 20 segundos</a>
       </div>
       <figure class="hero-img">
         <img src="img/vista3d.webp" width="1600" height="1352" alt="Vista 3D de uma bancada com os furos inclinados e o carregamento em cores" fetchpriority="high">
@@ -62,6 +64,28 @@
     </ul>
   </section>
 
+  <section id="vibracao" class="secao secao-alt vib">
+    <div class="wrap como">
+      <div>
+        <p class="eyebrow">Vibração · NBR 9653</p>
+        <h2>Sua licença limita a vibração do fogo?</h2>
+        <p class="lead">Descobrir no sismógrafo, depois da detonação, é tarde. Com o NextBlast você vê antes se o fogo fica dentro do limite e ajusta o plano até ficar.</p>
+        <ol class="passos">
+          <li><strong>Carga máxima por espera</strong> calculada a partir da ligação e dos tempos, janela a janela.</li>
+          <li><strong>Vibração prevista em cada ponto monitorado</strong> (residência, estrutura, escritório) comparada ao limite da NBR 9653.</li>
+          <li><strong>Passou do limite?</strong> Teste outros tempos, outra ligação ou deck de carga e compare na hora.</li>
+          <li><strong>K e n ajustados ao seu terreno</strong> com as medições do seu sismógrafo.</li>
+        </ol>
+        <a href="#avaliacao" class="btn btn-p">Testar grátis com o meu plano</a>
+        <p class="nota">Previsão é estimativa: a medição com sismógrafo continua indispensável.</p>
+      </div>
+      <figure class="video">
+        <video src="video/reel-vibracao.mp4" poster="img/reel-vibracao-capa.webp" controls playsinline preload="none" width="720" height="1280"></video>
+        <figcaption>20 segundos: do vermelho ao verde só mudando os tempos. Plano fictício.</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section id="como-funciona" class="secao">
     <div class="wrap como">
       <div>
@@ -73,7 +97,7 @@
           <li><strong>Gere a ligação automática</strong> em V ou diagonal, já com os tempos de cada conector.</li>
           <li><strong>Confira e emita o relatório.</strong> Isócronas, verificação do sequenciamento, carga por espera e vibração prevista, tudo no PDF.</li>
         </ol>
-        <a href="#demonstracao" class="btn btn-p">Quero ver com o meu plano</a>
+        <a href="#avaliacao" class="btn btn-p">Quero testar grátis com o meu plano</a>
       </div>
       <figure class="video">
         <video src="video/reel-croqui.mp4" poster="img/reel-capa.webp" controls playsinline preload="none" width="720" height="1280"></video>
@@ -128,7 +152,7 @@
           <p>A bancada em 3D com a detonação na ordem real de saída, e o relatório em PDF com croqui, resumo, segurança e tabela de furos.</p>
         </article>
       </div>
-      <p class="nota">Imagens de um plano fictício, criado para demonstração.</p>
+      <p class="nota">Clique em qualquer recurso para ampliar a imagem. Imagens de um plano fictício, criado para demonstração.</p>
     </div>
   </section>
 
@@ -156,12 +180,14 @@
     </div>
   </section>
 
-  <section id="demonstracao" class="secao">
+  <section id="avaliacao" class="secao">
+    <span id="demonstracao" aria-hidden="true"></span>
     <div class="wrap demo">
       <div>
-        <p class="eyebrow">Demonstração</p>
-        <h2>Veja o NextBlast com o seu plano</h2>
-        <p>Uma conversa online de cerca de 20 minutos: mostramos o fluxo completo, do croqui ao relatório, e tiramos suas dúvidas.</p>
+        <p class="eyebrow">Avaliação gratuita</p>
+        <h2>Teste o NextBlast grátis com o seu plano</h2>
+        <p>Peça seu <strong>link de avaliação gratuito</strong>: um acesso pessoal, direto no navegador, sem instalar nada. Seus planos ficam visíveis só para você.</p>
+        <p>Se preferir, marcamos uma <strong>conversa online de cerca de 20 minutos</strong> para mostrar o fluxo completo, do croqui ao relatório.</p>
         <p class="contato">Prefere e-mail? <a href="mailto:contato@nextblast.com.br">contato@nextblast.com.br</a></p>
       </div>
       <form id="form" class="form" novalidate>
@@ -170,10 +196,15 @@
         <label>Cargo ou função<input name="cargo" autocomplete="organization-title"></label>
         <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
         <label>WhatsApp (opcional)<input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel"></label>
-        <label class="full">Mensagem (opcional)<textarea name="mensagem" rows="3" placeholder="Ex.: tipo de operação, quantos fogos por mês, melhor horário"></textarea></label>
+        <fieldset class="full pref">
+          <legend>Prefiro</legend>
+          <label><input type="radio" name="prefere" value="Link de avaliação" checked> Receber o link de avaliação gratuito</label>
+          <label><input type="radio" name="prefere" value="Conversa online"> Uma conversa online</label>
+        </fieldset>
+        <label class="full">Mensagem (opcional)<textarea name="mensagem" rows="3" placeholder="Ex.: tipo de operação, limite de vibração da licença, quantos fogos por mês"></textarea></label>
         <label class="hp" aria-hidden="true">Não preencha<input name="site" tabindex="-1" autocomplete="off"></label>
         <label class="ok full"><input type="checkbox" name="aceite" required> <span>Concordo com o uso destes dados para o contato, conforme a <a href="privacidade.html">Política de Privacidade</a>.</span></label>
-        <button class="btn btn-p full" type="submit">Pedir demonstração</button>
+        <button class="btn btn-p full" type="submit">Pedir link de avaliação gratuito</button>
         <p class="msg full" id="msg" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -189,6 +220,13 @@
     <p class="mini">NextBlast™ © 2026. NextBlast é uma marca com pedido de registro no INPI.</p>
   </div>
 </footer>
+
+<dialog id="zoom" class="zoom" aria-label="Imagem ampliada">
+  <button class="z-fecha" type="button" aria-label="Fechar">×</button>
+  <button class="z-ant" type="button" aria-label="Imagem anterior">‹</button>
+  <figure><img id="zImg" alt=""><figcaption id="zCap"></figcaption></figure>
+  <button class="z-prox" type="button" aria-label="Próxima imagem">›</button>
+</dialog>
 
 <script src="site.js" defer></script>
 </body>
